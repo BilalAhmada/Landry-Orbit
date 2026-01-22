@@ -1,0 +1,70 @@
+.donation-confirmation-container {
+    padding: 20px;
+    text-align: center;
+    margin-top: 10px;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+.donation-confirmation-container h1 {
+    font-size: 2em;
+    color: #00266d;
+}
+
+.donation-details {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    transform: translateX(-100%);
+    animation: slideIn 0.8s ease-out forwards;
+}
+
+.donation-details h2 {
+    color: #333;
+}
+
+.donation-details ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.donation-details li {
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.donation-details .final-total {
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+.donation-confirmation-container button {
+    background-color: #00266d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.donation-confirmation-container button:hover {
+    background-color: #001a49;
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    to {
+      opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    to {
+      transform: translateX(0);
+    }
+}

@@ -1,0 +1,126 @@
+.footer {
+  background-color: #f2f5ff;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 60px;
+  color: #333;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin-bottom: 30px;
+}
+
+.footer-nav,
+.footer-contact {
+  flex: 1 1 300px;
+  margin: 10px;
+}
+
+.footer-nav h4,
+.footer-contact h4 {
+  color: #00266d;
+  margin-bottom: 10px;
+}
+
+.footer-nav-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav-list li {
+  margin: 5px 0;
+}
+
+.footer-nav-list li a {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-nav-list li a:hover {
+  text-decoration: underline;
+}
+
+.footer-logo-social {
+  text-align: left;
+  margin: 10px;
+}
+
+.footer-logo {
+  width: 200px;
+  margin-bottom: 10px;
+  background-color: #00266d;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+}
+
+.social-icons a {
+  color: #00266d;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #000;
+}
+
+/* Contact Info Section */
+.footer-contact {
+  text-align: center;
+}
+
+.footer-contact .contact-intro {
+  color: #00266d;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-contact .contact-info {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  color: black;
+  max-width: fit-content;
+}
+
+.footer-contact .contact-info li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.footer-contact .contact-info li svg {
+  margin-right: 10px;
+  color: black;
+  min-width: 20px;
+}
+
+.footer-contact .contact-info a {
+  color: black;
+  text-decoration: none;
+}
+
+.footer-contact .contact-info a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 20px;
+}

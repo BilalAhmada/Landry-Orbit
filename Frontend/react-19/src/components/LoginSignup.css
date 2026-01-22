@@ -1,0 +1,141 @@
+.auth-flow-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.header-underline {
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 3px;
+  width: 50px;
+  background-color: #00266d;
+  border-radius: 2px;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 10px 12px 10px;
+  font-size: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+  background: none;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  border-color: #00266d;
+}
+
+.focused-input {
+  border-color: #00266d;
+}
+
+.invalid-input {
+  border-color: red;
+}
+
+.label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #888;
+  font-size: 16px;
+  pointer-events: none;
+  transition: all 0.2s ease-out;
+  background-color: white;
+  padding: 0 5px;
+  border-radius: 2px;
+}
+
+.focused-label {
+  top: -10px;
+  left: 8px;
+  font-size: 12px;
+  color: #00266d;
+}
+
+.invalid-label {
+  color: red;
+}
+
+.error-message {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.button,
+.google-button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s;
+}
+
+.button {
+  background-color: #00266d;
+  color: white;
+}
+
+.button-hover {
+  background-color: #001a4d;
+}
+
+.google-button {
+  background-color: #dd4b39;
+  color: white;
+}
+
+.google-button-hover {
+  background-color: #c23321;
+}
+
+.switch-text {
+  text-align: center;
+  font-size: 14px;
+}
+
+.link {
+  color: #00266d;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.link-hover {
+  color: #001a4d;
+}
+
+.password-requirements {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #555;
+}
+
+.valid-requirement {
+  color: green;
+}
+
+.invalid-requirement {
+  color: red;
+}

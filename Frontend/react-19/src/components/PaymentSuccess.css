@@ -1,0 +1,101 @@
+/* Payment Success Page */
+.payment-success {
+    max-width: 500px;
+    margin: 60px auto;
+    margin-top: 100px;
+    padding: 30px 40px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 38, 109, 0.15);
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #00266d;
+    animation: fadeIn 0.6s ease-in-out;
+  }
+  
+  .payment-success h2 {
+    color: #28a745;
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  
+  .payment-success p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+  }
+  
+  .btn-home {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background-color: #00266d;
+    color: #ffffff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-home:hover {
+    background-color: #0144a8;
+  }
+  .payment-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .btn-home,
+  .btn-status {
+    background-color: #00266d;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    border-radius: 15px;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-home:hover,
+  .btn-status:hover {
+    background-color: #001a49;
+  }
+  .payment-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .btn-home,
+  .btn-status {
+    background-color: #00266d;
+    color: white;
+    text-decoration: none;
+    padding: 10px 25px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: inline-block;
+  }
+  
+  .btn-home:hover,
+  .btn-status:hover {
+    background-color: #001a49;
+  }
+  
+ 
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

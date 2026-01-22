@@ -1,0 +1,44 @@
+.live-status-container {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.status-heading {
+  font-size: 26px;
+  color: #00266d;
+  margin-bottom: 20px;
+}
+
+.status-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+  text-align: left;
+}
+
+.status-loading {
+  font-size: 18px;
+  color: #333;
+  margin-top: 20px;
+}
+
+.status-error,
+.no-orders {
+  font-size: 18px;
+  color: red;
+  font-weight: bold;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.status-highlight {
+  color: #00266D;
+  font-weight: 600;
+}
+

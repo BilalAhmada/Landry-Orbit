@@ -1,0 +1,324 @@
+/* Enhanced ServicesList Styles */
+/* Enhanced ServicesList Styles */
+
+.pricing-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  margin-top: 80px;
+}
+
+.services-title {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.pricing-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.pricing-list {
+  flex: 1;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-bottom: 15px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.pricing-item:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.pricing-left {
+  flex: 1;
+}
+
+.service-title {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 5px;
+}
+
+.service-price {
+  display: block;
+  font-size: 1rem;
+  color: #1e3a8a;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.service-description {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.pricing-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.action-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #1e3a8a;
+  color: white;
+  border-radius: 6px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-btn:hover:not(:disabled) {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+.action-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.quantity-display {
+  background: #f1f5f9;
+  border: 2px solid #1e3a8a;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-weight: bold;
+  color: #1e3a8a;
+  min-width: 40px;
+  text-align: center;
+}
+
+.summary-panel {
+  width: 350px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.summary-panel.sticky {
+  position: sticky;
+  top: 20px;
+}
+
+.selected-items {
+  margin-bottom: 25px;
+}
+
+.selected-items h3 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.selected-services-list {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.selected-service-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  gap: 10px;
+}
+
+.selected-service-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.selected-service-name {
+  display: block;
+  font-weight: 600;
+  color: #1e3a8a;
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.selected-service-details {
+  display: block;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.selected-service-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mini-btn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #1e3a8a;
+  color: white;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mini-btn:hover {
+  background: #1e40af;
+  transform: scale(1.05);
+}
+
+.selected-quantity {
+  min-width: 20px;
+  text-align: center;
+  font-weight: 600;
+  color: #1e3a8a;
+  font-size: 0.9rem;
+}
+
+.selected-service-subtotal {
+  font-weight: 600;
+  color: #1e3a8a;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.total-section {
+  border-top: 2px solid #e2e8f0;
+  padding-top: 20px;
+}
+
+.total-price {
+  font-size: 1.3rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.total-price strong {
+  color: #1e3a8a;
+  font-size: 1.5rem;
+}
+
+.place-order-btn {
+  width: 100%;
+  padding: 15px 25px;
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.place-order-btn:hover:not(:disabled) {
+  background: #047857;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+}
+
+.place-order-btn:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .pricing-content {
+    flex-direction: column;
+  }
+
+  .summary-panel {
+    width: 100%;
+    position: relative;
+    top: auto;
+  }
+
+  .pricing-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .pricing-actions {
+    align-self: flex-end;
+  }
+
+  .selected-service-item {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .selected-service-info {
+    flex-basis: 100%;
+  }
+
+  .selected-service-actions,
+  .selected-service-subtotal {
+    flex-basis: auto;
+  }
+}
+
+/* Scrollbar Styling for Selected Services */
+.selected-services-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.selected-services-list::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 3px;
+}
+
+.selected-services-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.selected-services-list::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

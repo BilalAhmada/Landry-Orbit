@@ -1,0 +1,106 @@
+.profile-page {
+  padding: 30px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-header h2 {
+  color: #00266D;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.profile-header p {
+  font-size: 16px;
+  color: #444;
+}
+
+.current-order-section {
+  margin-bottom: 30px;
+}
+
+.current-order-section h3 {
+  font-size: 22px;
+  color: #00266D;
+  margin-bottom: 15px;
+}
+
+.orders-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.order-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 38, 109, 0.08);
+  transition: 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 38, 109, 0.18);
+}
+
+.order-card h4 {
+  color: #00266D;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.order-card p {
+  font-size: 14px;
+  color: #333;
+  margin: 6px 0;
+}
+
+.password-section {
+  margin-top: 50px;
+}
+
+.password-section h3 {
+  font-size: 22px;
+  color: #00266D;
+  margin-bottom: 15px;
+}
+
+.password-section input {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+  max-width: 350px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.password-section button {
+  background-color: #00266D;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.password-section button:hover {
+  background-color: #0040A0;
+}
+
+.password-message {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #00266D;
+}

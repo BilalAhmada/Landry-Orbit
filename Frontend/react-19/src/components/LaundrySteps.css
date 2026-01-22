@@ -1,0 +1,52 @@
+.steps-container {
+    text-align: center;
+    padding: 20px;
+    background: #ffffff;
+    background-position: center;
+     margin-top: 50px;
+  }
+  
+  .steps-title {
+    font-size: 1.9rem;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 50px;
+  }
+  
+  .steps-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 80px;
+  }
+  
+  .step {
+    width: 200px;
+    text-align: center;
+  }
+  
+  .step img {
+    width: 150px;
+    height: 150px; 
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, filter 0.3s ease;
+    border: 2px solid black;
+    object-fit: cover; 
+  }
+  
+  
+  .step img:hover {
+    transform: scale(1.05);
+    filter: brightness(90%);
+    
+  }
+  
+  .step p {
+    margin-top: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: black;
+  }
+  
